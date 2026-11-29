@@ -1,0 +1,8 @@
+
+
+
+# CS231: Deep Learning for Computer Vision
+- https://cs231n.stanford.edu/schedule.html
+- [cs231n.github.io](https://cs231n.github.io/)
+- [cs231n Lecture 4: Neural Networks and Backpropagation](https://cs231n.stanford.edu/slides/2026/lecture_4.pdf)
+- [cs231n optimization-2](https://cs231n.github.io/optimization-2/)
